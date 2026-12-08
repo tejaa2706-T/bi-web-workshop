@@ -1,4 +1,31 @@
-
 h1{
-    color: blue;
+    color:red;
+}
+#card {
+    border-style: solid;
+    border-color: black;
+    border-width: 2px;
+    text-align: center;
+    border-radius: 20px;
+    width: 350px;
+    overflow: hidden;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto; 
+}
+#user-image{
+    border-radius: 20px;
+    width:100%; 
+}
+#card button{
+    width: 100px;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+
+}
+#card button:hover
+{
+    background-color:orange;
+    cursor: pointer;
 }
